@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import iconWin from "../assets/images/icon_window.png";
+import iconWin from "../assets/images/windows/icon_window.png";
 import Link from "next/link";
 
 export default function OsPage() {
@@ -24,6 +24,16 @@ export default function OsPage() {
             <Image width={100} height={100} alt="" src={iconWin} />
           }
           href="/windows11/loading"
+        />
+        <Tile
+          title="macOS Tahoe"
+          description="On volume 2"
+          icon={
+            <svg width="100" height="100" viewBox="0 0 24 30" fill="white">
+              <path d="M19.8 15.5c-.1-2.3 1.2-4.3 3-5.6-1.1-1.6-2.8-2.8-4.8-3.1-2-.3-4.2.6-5.3.8-1.2.2-3-.8-4.9-.8-2.8.1-5.3 1.7-6.8 4.2-2.9 5.1-.7 12.5 2.1 16.6 1.4 2 3 4.3 5.1 4.2 2-.1 2.8-1.3 5.2-1.3s3.1 1.3 5.2 1.2c2.2-.1 3.6-2 5-4 1.5-2.3 2.1-4.5 2.1-4.6.1-.1-4.1-1.6-4.1-5.8zM14.2 4.4C15.3 2.8 15.7.7 15.5 0c-1.5.1-3.3.9-4.4 2.5-1 1.5-1.6 3.6-1.4 5.7 1.7.1 3.2-.7 4.3-2.4z"/>
+            </svg>
+          }
+          href="/macos/loading"
         />
       </div>
       <div className="flex-1" />
